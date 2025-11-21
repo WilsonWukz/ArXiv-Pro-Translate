@@ -1,0 +1,5 @@
+{
+  "name": "ArXiv Pro Translator",
+  "description": "A professional-grade English-to-Chinese translator optimized for academic papers and arXiv abstracts. Supports text and PDF document translation with export capabilities.",
+  "requestFramePermissions": []
+}
